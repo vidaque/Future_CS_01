@@ -1,0 +1,10 @@
+Starting Nmap 7.95 ( https://nmap.org ) at 2026-06-04 11:47 IST
+Nmap scan report for testphp.vulnweb.com (44.228.249.3)
+Host is up.
+rDNS record for 44.228.249.3: ec2-44-228-249-3.us-west-2.compute.amazonaws.com
+
+PORT    STATE    SERVICE
+80/tcp  filtered http
+443/tcp filtered https
+
+Nmap done: 1 IP address (1 host up) scanned in 3.32 seconds
